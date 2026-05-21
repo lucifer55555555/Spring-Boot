@@ -1,0 +1,9 @@
+POST http://localhost:8080/book/addBook
+Content-Type: application/json
+
+{
+    "id":1,
+    "title":"Java",
+    "author":"Pratham",
+    "price":500
+}
